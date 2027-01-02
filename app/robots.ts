@@ -1,6 +1,6 @@
 import type { MetadataRoute } from 'next'
 
-const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://skinme.app'
+const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'https://makeskins.com'
 
 export default function robots(): MetadataRoute.Robots {
   return {
